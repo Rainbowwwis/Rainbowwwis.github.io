@@ -5,7 +5,7 @@
 }
 
 :root {
-    --bg: #ebdebd;
+    --bg: #f8ecd1;
     --surface: #ffffff;
     --surface-soft: #fff7cf;
     --text: #333333;
@@ -238,7 +238,7 @@ figure:hover {
 }
 .brand {
     font-family: "Noto Serif SC", serif;
-    font-size: 1.05rem; color: var(--text); text-decoration: none;
+    font-size: 1.2rem; color: var(--text); text-decoration: none;
 }
 .nav-links { display: flex; gap: 26px; margin-left: auto; }
 .nav-links a {
@@ -249,9 +249,9 @@ figure:hover {
 .nav-links a:hover { color: var(--text); }
 .nav-links a.active { color: var(--text); border-bottom-color: var(--accent); }
 #theme-toggle {
-    font-size: 0.82rem; padding: 5px 12px; margin: 0;
+    font-size: 1rem; padding: 5px 12px; margin: 0;
     background: transparent; color: var(--text);
-    border: 1px solid rgba(0, 0, 0, 0.15); border-radius: 999px;
+    border: 1px solid rgba(0, 0, 0, 0.15); border-radius: 20px;
 }
 .dark #theme-toggle { border-color: rgba(255, 255, 255, 0.18); }
 
@@ -312,11 +312,29 @@ figure:hover {
 .featured-grid figcaption p { font-size: 0.8rem; color: var(--text-muted); }
 
 .site-footer {
+    position: relative;
+    max-width: none;
+    margin: 0;
+    padding: 0;
+    box-shadow: var(--shadow);
+}
+.site-footer::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 50px;
+    right: 50px;
+    height: 1px;
+    background: rgba(52, 33, 5, 0.185);
+}
+.footer-inner {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 28px 20px 20px;
     display: flex; justify-content: space-between; align-items: center;
     font-size: 0.85rem; color: var(--text-muted);
-    border-top: 1px solid rgba(0, 0, 0, 0.06);
-    padding-top: 28px; padding-bottom: 40px;
 }
+
 .site-footer a { color: var(--text); text-decoration: none; }
 .site-footer a:hover { color: var(--accent-hover); }
 
