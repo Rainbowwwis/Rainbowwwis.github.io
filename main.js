@@ -99,10 +99,10 @@ if (featuredGrid) {
         fetch("comics.json").then(r => r.json())
     ])
     .then(([finished, sketches, comics]) => {
-        const f = finished.slice(-2).reverse();
-        const s = sketches.slice(-2).reverse();
-        const c = comics.slice(-2).reverse();
-        const items = [f[0], s[0], c[0], f[1], s[1], c[1]];
+        const f = [finished[2], finished[3]];
+        const s = [sketches[3], sketches[6]];
+        const c = [comics[2], comics[1]];
+        const items = [f[0], c[0], s[1], s[0], f[1],  c[1]];
 
         featuredGrid.innerHTML = items.map(item => `
             <figure>

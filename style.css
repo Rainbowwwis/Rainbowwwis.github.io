@@ -30,6 +30,9 @@
     --border: rgba(255,255,255,0.06)
 }
 
+html {
+    scroll-behavior: smooth;
+}
 a, button, li, figure, img {
     transition: all 0.3s ease;
 }
@@ -256,23 +259,29 @@ figure:hover {
     display: flex; align-items: center; gap: 48px;
     padding-top: 64px; padding-bottom: 64px;
 }
-.hero-text { flex: 1; min-width: 0; }
+.hero-text { 
+    flex: 1; min-width: 0; 
+    background:rgba(255, 253, 246, 0.644);
+    padding: 30px; border-radius: 16px; box-shadow: var(--shadow);
+}
+.dark .hero-text { background: rgba(77, 77, 77, 0.562); }
 .eyebrow {
     font-size: 0.78rem; letter-spacing: 0.14em; text-transform: uppercase;
     color: var(--text-muted); margin-bottom: 14px;
 }
 .hero h1 { font-size: 2.6rem; line-height: 1.25; margin-bottom: 16px; }
-.hero-desc { font-size: 1rem; color: var(--text-muted); max-width: 32em; margin-bottom: 18px; }
-.hero-tags { font-size: 0.88rem; color: var(--text-muted); margin-bottom: 28px; }
+.hero-desc { font-size: 1.1rem; color: var(--text-muted); max-width: 32em; margin-bottom: 18px; }
+.hero-tags { font-size: 1rem; color: var(--text-muted); margin-bottom: 28px; }
 .hero-actions { display: flex; align-items: center; gap: 16px; }
 .btn-ghost {
-    display: inline-block; font-size: 0.9rem; color: var(--text); text-decoration: none;
-    padding: 9px 20px; border: 1px solid rgba(0, 0, 0, 0.18); border-radius: 999px;
+    background: rgb(255, 255, 245);
+    display: inline-block; font-size: 1.1rem; color: var(--text); text-decoration: none;
+    padding: 9px 20px; border-radius: 15px;
     transition: background-color 0.2s ease;
 }
 .btn-ghost:hover { background: rgba(0, 0, 0, 0.04); }
-.dark .btn-ghost { border-color: rgba(255, 255, 255, 0.2); }
-.dark .btn-ghost:hover { background: rgba(255, 255, 255, 0.06); }
+.dark .btn-ghost { background: rgba(26, 26, 26, 0.551); }
+.dark .btn-ghost:hover { background: rgba(124, 124, 124, 0.397); }
 .profile-image {
     width: 52px; height: 52px; border-radius: 50%;
     object-fit: cover; margin-top: 0; flex-shrink: 0;
@@ -299,7 +308,7 @@ figure:hover {
 .featured-grid figure:hover { transform: none; }
 .featured-grid figure img { border-radius: 10px; }
 .featured-grid figcaption { margin-top: 8px; }
-.featured-grid h3 { font-size: 0.95rem; font-weight: 500; margin-bottom: 2px; }
+.featured-grid h3 { font-size: 1.1rem; font-weight: 500; margin-bottom: 2px; }
 .featured-grid figcaption p { font-size: 0.8rem; color: var(--text-muted); }
 
 .site-footer {
