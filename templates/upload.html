@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>上传作品</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <h1 class="upheader">上传新作品</h1>
+    <form action="/upload" method="post" enctype="multipart/form-data">
+        <label class="photoin">图片 <input type="file" name="image" accept="image/*" required></label><br><br>
+
+        <label class="categoryin">分类
+            <select name="category" required>
+                <option value="finished">完稿</option>
+                <option value="sketch">速写</option>
+                <option value="comic">漫画</option>
+                <option value="photos">摄影</option>
+            </select>
+        </label><br><br>
+
+        <label class="titlein">标题 <input type="text" name="title"></label><br><br>
+        <label class="descin">描述 <input type="text" name="description"></label><br><br>
+        <label class="datein">日期 <input type="text" name="date" placeholder="2026.12"></label><br><br>
+
+        <!-- 启用口令时把下面这行取消注释 -->
+        <label class="keyin">口令 <input type="password" name="key"></label><br><br>
+
+        <button class="uploadbtn" type="submit">上传</button>
+    </form>
+</body>
+</html>
